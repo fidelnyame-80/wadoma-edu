@@ -74,8 +74,7 @@ export default function HeroSection() {
 
   return (
     <section
-      className="relative overflow-hidden"
-      style={{ height: "clamp(36rem, 60vw, 42rem)" }}
+      className="relative min-h-[30rem] overflow-hidden sm:min-h-[36rem] lg:min-h-[42rem]"
     >
       {/* Background media */}
       <img
@@ -107,10 +106,10 @@ export default function HeroSection() {
 
       {/* Content */}
       <div
-        className="relative z-10 mx-auto flex h-full items-center lg:items-start"
+        className="relative z-10 mx-auto flex min-h-[inherit] items-center lg:items-start"
         style={{
           paddingInline: "clamp(1.5rem, 6vw, 5rem)",
-          paddingTop: "clamp(4rem, 8vw, 7rem)",
+          paddingTop: "clamp(2.25rem, 8vw, 7rem)",
           paddingBottom: "clamp(2rem, 6vw, 6rem)",
           maxWidth: "clamp(75rem,92vw,90rem)",
         }}
@@ -193,14 +192,13 @@ export default function HeroSection() {
               marginBottom: "clamp(1.5rem,3vw,3rem)",
             }}
           >
-            Wadoma is committed to academic excellence, character
-            development, and leadership in a supportive community.
+            Explore admissions at Wadoma. Ask about entry requirements, school fees, or arranging a visit.
           </MotionText>
 
           <div className="flex flex-wrap" style={{ gap: "clamp(.8rem,1.6vw,1.3rem)" }}>
             <a
               href="/admissions/"
-              className="flex items-center gap-2 rounded-full font-medium text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(30,100,220,0.45)]"
+              className="inline-flex min-h-12 items-center gap-2 rounded-full font-bold text-white shadow-[0_8px_24px_rgba(15,50,150,0.45)] transition-all duration-300 hover:-translate-y-1"
               style={{
                 background: "linear-gradient(135deg, #2563eb, #1d4ed8)",
                 fontSize: "clamp(.88rem,.9vw,1rem)",
@@ -208,7 +206,7 @@ export default function HeroSection() {
                 paddingBlock: "clamp(.7rem,1vw,.95rem)",
               }}
             >
-              Apply Now
+              Admissions
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path
                   d="M3 8h10M9 4l4 4-4 4"
