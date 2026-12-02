@@ -2,7 +2,7 @@
 
 Next.js App Router pilot with a school landing page and a dedicated admissions route.
 
-- `/` — landing page adapted from the AGS homepage components, including the animated SVGs and a floating Admissions button.
+- `/` — admissions-first Wadoma welcome page with SVG accents, a parent enquiry overview and a floating Admissions button.
 - `/admissions/` — admissions information and a simulated enquiry. Use sample details to try it.
 
 Run `npm ci` then `npm run dev` and open http://localhost:3000. Run `npm run build` to produce a static export in `out/`.

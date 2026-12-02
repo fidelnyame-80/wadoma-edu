@@ -6,8 +6,7 @@ import { school } from "../school";
 
 const navLinks = [
   { label: "Home", href: "/", page: "home" },
-  { label: "About", href: "/#about" },
-  { label: "Academics", href: "/#academics" },
+  { label: "Joining Wadoma", href: "/#admissions-options" },
   { label: "School News", href: "/#news" },
   { label: "Community", href: "/#community" },
   { label: "Admissions", href: "/admissions/", page: "admissions" },
