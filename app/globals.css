@@ -110,3 +110,52 @@ footer { padding-block: 1rem 4.5rem; color: var(--muted); border-top: 1px solid 
   .wadoma-hero-action { margin-top: 1.15rem; }
   .wadoma-visit-inner { grid-template-columns: 1fr; }
 }
+
+.wadoma-welcome-art {
+  position: absolute;
+  z-index: 0;
+  right: clamp(1rem, 6vw, 6rem);
+  bottom: clamp(1.5rem, 5vw, 4.5rem);
+  width: clamp(13rem, 34vw, 28rem);
+  color: #fff1cb;
+  filter: drop-shadow(0 2px 3px #071a3490);
+  pointer-events: none;
+}
+.wadoma-welcome-inner { position: relative; z-index: 1; }
+.wadoma-hero-action, .wadoma-visit-link, .floating {
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+.floating:hover { background: #194ba4; }
+.wadoma-visit-link:hover { color: #0a2c67; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .wadoma-welcome-copy > * { animation: wadoma-arrive .58s both ease-out; }
+  .wadoma-welcome-copy > p { animation-delay: .09s; }
+  .wadoma-welcome-copy > a { animation-delay: .16s; }
+  .wadoma-flight-trail { animation: wadoma-flight 1.55s .22s both ease-out; }
+  .wadoma-paper-plane, .wadoma-art-star { animation: wadoma-sketch-in .8s .78s both ease-out; }
+  .wadoma-hero-action:hover, .floating:hover { transform: translateY(-2px); }
+
+  @supports (animation-timeline: view()) {
+    .wadoma-visit-photo svg {
+      animation: wadoma-sketch-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+@keyframes wadoma-arrive {
+  from { opacity: .45; transform: translateY(.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes wadoma-flight {
+  from { opacity: 0; stroke-dashoffset: 56; }
+  to { opacity: .9; stroke-dashoffset: 0; }
+}
+@keyframes wadoma-sketch-in {
+  from { opacity: 0; transform: translate(-10px, 7px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+@media (max-width: 699px) {
+  .wadoma-welcome-art { top: 1.75rem; right: .65rem; bottom: auto; width: 8.8rem; }
+}

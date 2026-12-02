@@ -45,7 +45,7 @@ export default function EnquiryForm() {
   if (receipt) {
     return (
       <div className="receipt">
-        <h3 ref={confirmation} tabIndex={-1}>Demo enquiry complete</h3>
+        <h3 ref={confirmation} tabIndex={-1}>Sample enquiry complete</h3>
         <p>{receipt.level} · {receipt.topic}</p>
         <button className="button" onClick={() => setReceipt(null)}>Try another enquiry</button>
       </div>
@@ -63,7 +63,7 @@ export default function EnquiryForm() {
         </div>
         <label>Message (optional)<textarea name="message" rows={3} maxLength={600} /></label>
         <div className="actions">
-          <button className="button" type="submit">Submit demo enquiry</button>
+          <button className="button" type="submit">Submit enquiry</button>
           <button className="sample" type="button" onClick={fillSample}>Use sample details</button>
         </div>
       </fieldset>

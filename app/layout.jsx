@@ -13,7 +13,7 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar />
         {children}
-        <footer className="shell">{school.name} · School website pilot</footer>
+        <footer className="shell">{school.name}</footer>
       </body>
     </html>
   );

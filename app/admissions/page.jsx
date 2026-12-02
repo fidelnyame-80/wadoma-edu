@@ -17,7 +17,7 @@ export default function Admissions() {
       <div className="shell admissions-grid">
         <section id="enquiry" className="panel">
           <h2>Admissions enquiry</h2>
-          <p className="muted">Use sample details to try the pilot. The school won’t receive this enquiry.</p>
+          <p className="muted">Try the form with sample details. Your enquiry won’t be sent to the school.</p>
           <EnquiryForm />
         </section>
         <aside className="guide">

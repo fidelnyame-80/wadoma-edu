@@ -5,8 +5,8 @@ export default function AdmissionsPreview() {
     <section id="admissions-options" className="wadoma-visit">
       <div className="shell wadoma-visit-inner">
         <div className="wadoma-visit-copy">
-          <h2>See the school for yourself.</h2>
-          <p>Walk through the learning spaces and bring your questions about classes, entry requirements and fees.</p>
+          <h2>Come and meet us.</h2>
+          <p>Thinking about Wadoma for your child? Ask about visiting the school and bring any questions about joining us.</p>
           <Link href="/admissions/#enquiry" className="wadoma-visit-link">Enquire about a visit</Link>
         </div>
         <figure className="wadoma-visit-photo">
