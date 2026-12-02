@@ -7,8 +7,6 @@ import { school } from "../school";
 const navLinks = [
   { label: "Home", href: "/", page: "home" },
   { label: "Joining Wadoma", href: "/#admissions-options" },
-  { label: "School News", href: "/#news" },
-  { label: "Community", href: "/#community" },
   { label: "Admissions", href: "/admissions/", page: "admissions" },
 ];
 
@@ -72,7 +70,7 @@ export default function Navbar({ currentPage = "home" }) {
   }, [closeMenu, isMenuOpen]);
 
   return (
-    <nav className="sticky top-0 z-50 block w-full border-b border-white/10 bg-[#061a34]/78 px-4 py-3 shadow-[0_12px_32px_rgba(2,10,24,0.16)] backdrop-blur-md sm:px-6 lg:py-2">
+    <nav className="sticky top-0 z-50 block w-full border-b border-white/10 bg-[#071a34] px-4 py-3  sm:px-6 lg:py-2">
       <div ref={mobileMenuRef} className="relative mx-auto max-w-[1200px]">
         <div className="flex items-center justify-between gap-4">
           {/* Left Logo */}
@@ -84,7 +82,7 @@ export default function Navbar({ currentPage = "home" }) {
               aria-label="Wadoma home"
             >
               {/* Logo */}
-              <div className="h-12 w-12 shrink-0 sm:h-14 sm:w-14">
+              <div className="grid h-11 w-11 shrink-0 place-items-center">
                 <span className="crest" aria-hidden="true">{school.initials}</span>
               </div>
               <span className="whitespace-nowrap text-xs font-extrabold uppercase tracking-[0.07em] text-white sm:text-sm lg:text-xs xl:text-sm">

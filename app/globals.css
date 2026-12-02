@@ -54,3 +54,59 @@ footer { padding-block: 1rem 4.5rem; color: var(--muted); border-top: 1px solid 
 }
 
 .floating { z-index: 120; }
+
+.wadoma-welcome {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: clamp(34rem, 72svh, 46rem);
+  overflow: hidden;
+  background: #071a34;
+  color: white;
+  scroll-margin-top: 4.5rem;
+}
+.wadoma-welcome-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% 38%;
+}
+.wadoma-welcome::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #071a34 0%, #071a34ed 23%, #071a3470 54%, #071a3400 82%);
+  content: '';
+}
+.wadoma-welcome-inner { padding-block: 3.5rem; }
+.wadoma-welcome-copy { max-width: 35rem; }
+.wadoma-welcome h1 { max-width: 10ch; font-size: clamp(3.75rem, 7.4vw, 7.15rem); line-height: .98; }
+.wadoma-welcome h1 em { color: #c7dcff; font-weight: inherit; }
+.wadoma-welcome p { max-width: 29rem; margin-top: 1.35rem; color: #e6efff; font-size: clamp(1rem, 1.65vw, 1.2rem); }
+.wadoma-hero-action { margin-top: 1.55rem; min-height: 3.35rem; padding-inline: 1.4rem; border-radius: .3rem; background: #e1edff; color: #071a34; }
+.wadoma-hero-action:hover { background: white; }
+.wadoma-visit { padding-block: clamp(3rem, 8vw, 7rem); background: #f8f6ef; scroll-margin-top: 4.5rem; }
+.wadoma-visit-inner { display: grid; grid-template-columns: 1fr 1.12fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
+.wadoma-visit h2 { max-width: 14ch; font-size: clamp(2.3rem, 5vw, 4rem); }
+.wadoma-visit p { max-width: 29rem; margin-top: 1rem; color: #434f63; }
+.wadoma-visit-link { display: inline-block; min-height: 2.75rem; margin-top: .75rem; padding-block: .65rem; color: #17489f; font-weight: 750; text-decoration: underline; text-underline-offset: .35em; }
+.wadoma-visit-photo { position: relative; margin: 0; }
+.wadoma-visit-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
+.wadoma-visit-photo svg { position: absolute; bottom: -1.4rem; left: -1rem; width: 8rem; color: #528ed9; pointer-events: none; }
+.crest { background: #e1edff; color: #071a34; }
+.floating { border-width: 1px; border-color: #c8dcff; box-shadow: 0 4px 15px #071a3440; }
+
+@media (max-width: 699px) {
+  .wadoma-welcome { align-items: end; min-height: 0; }
+  .wadoma-welcome-photo { height: 17rem; object-position: 66% 30%; }
+  .wadoma-welcome::after { height: 17rem; background: linear-gradient(180deg, #071a3400 48%, #071a34 100%); }
+  .wadoma-welcome-inner { padding-block: 12.25rem 2rem; }
+  .wadoma-welcome h1 { font-size: clamp(2.85rem, 11vw, 4.25rem); }
+  .wadoma-welcome p { margin-top: .85rem; }
+  .wadoma-hero-action { margin-top: 1.15rem; }
+  .wadoma-visit-inner { grid-template-columns: 1fr; }
+}
