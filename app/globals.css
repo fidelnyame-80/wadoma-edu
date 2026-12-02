@@ -1,4 +1,7 @@
-:root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; --navy: #101e3a; --ink: #19243b; --gold: #efc66d; --muted: #4a566b; }
+@import "tailwindcss";
+
+@layer base {
+:root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; --navy: #101e3a; --ink: #19243b; --gold: #245cc2; --muted: #4a566b; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #faf9f6; color: var(--ink); }
 .shell { width: min(100% - 2.25rem, 70rem); margin-inline: auto; }
@@ -16,14 +19,14 @@ nav a { padding-block: .75rem; }
 .hero p:not(.eyebrow), .admissions-hero p:not(.eyebrow) { max-width: 34rem; font-size: clamp(1rem, 2vw, 1.2rem); }
 .image-caption { position: absolute; right: 1rem; bottom: .7rem; color: white; background: #101e3adb; padding: .2rem .45rem; font-size: .8rem; }
 .eyebrow { font-weight: 750; font-size: .875rem; text-transform: uppercase; letter-spacing: .13em; }
-.hero .eyebrow, .admissions-hero .eyebrow { color: var(--gold); }
+.hero .eyebrow, .admissions-hero .eyebrow { color: #afcdff; }
 h1, h2, h3 { margin: 0; line-height: 1.06; }
 h1, h2 { font-family: Georgia, serif; }
 h1 { font-size: clamp(2.65rem, 7.5vw, 6rem); letter-spacing: -.045em; max-width: 14ch; }
 h2 { font-size: clamp(1.8rem, 3.5vw, 2.65rem); letter-spacing: -.035em; }
 .welcome { padding-block: 2.5rem 4.5rem; display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 1.5rem; }
 .welcome p { max-width: 35rem; color: var(--muted); }
-.button { display: inline-flex; align-items: center; justify-content: center; padding: .65rem 1.2rem; min-height: 3rem; border: 0; border-radius: .6rem; background: var(--gold); color: var(--navy); font: 750 1rem system-ui, sans-serif; cursor: pointer; }
+.button { display: inline-flex; align-items: center; justify-content: center; padding: .65rem 1.2rem; min-height: 3rem; border: 0; border-radius: .6rem; background: var(--gold); color: white; font: 750 1rem system-ui, sans-serif; cursor: pointer; }
 .floating { position: fixed; bottom: max(1rem, env(safe-area-inset-bottom)); right: max(1rem, calc((100vw - 70rem) / 2)); z-index: 3; box-shadow: 0 5px 24px #101e3a48; border: 2px solid white; border-radius: 3rem; min-height: 3.35rem; }
 .admissions-hero { padding-block: clamp(2.5rem, 7vw, 5rem); background: var(--navy); color: white; }
 .admissions-hero h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); }
@@ -47,3 +50,7 @@ footer { padding-block: 1rem 4.5rem; color: var(--muted); border-top: 1px solid 
 :focus-visible { outline: 3px solid #5479c3; outline-offset: 3px; }
 @media (max-width: 700px) { .welcome, .admissions-grid { grid-template-columns: 1fr; } .welcome { gap: .2rem; } .hero { background-position: 64% center; } }
 @media (max-width: 480px) { .fields { grid-template-columns: 1fr; } .actions { display: grid; } }
+
+}
+
+.floating { z-index: 120; }

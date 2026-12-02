@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Navbar from './home/Navbar';
 import { school } from './school';
 import './globals.css';
 
@@ -11,18 +11,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <header className="mast">
-          <div className="shell header-inner">
-            <Link href="/" className="brand">
-              <span className="crest" aria-hidden="true">{school.initials}</span>
-              {school.name}
-            </Link>
-            <nav aria-label="Main navigation">
-              <Link href="/">Home</Link>
-              <Link href="/admissions/">Admissions</Link>
-            </nav>
-          </div>
-        </header>
+        <Navbar />
         {children}
         <footer className="shell">{school.name} · School website pilot</footer>
       </body>
