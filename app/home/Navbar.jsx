@@ -72,7 +72,7 @@ export default function Navbar({ currentPage = "home" }) {
   }, [closeMenu, isMenuOpen]);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#061a34]/78 px-4 py-3 shadow-[0_12px_32px_rgba(2,10,24,0.16)] backdrop-blur-md sm:px-6 lg:py-2">
+    <nav className="sticky top-0 z-50 block w-full border-b border-white/10 bg-[#061a34]/78 px-4 py-3 shadow-[0_12px_32px_rgba(2,10,24,0.16)] backdrop-blur-md sm:px-6 lg:py-2">
       <div ref={mobileMenuRef} className="relative mx-auto max-w-[1200px]">
         <div className="flex items-center justify-between gap-4">
           {/* Left Logo */}
