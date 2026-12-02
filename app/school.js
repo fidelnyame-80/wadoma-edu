@@ -1,4 +1,4 @@
-const school = {
+export const school = {
   name: 'Wadoma',
   initials: 'W',
   levels: ['Early years', 'Primary', 'Junior high', 'I’m not sure yet'],
